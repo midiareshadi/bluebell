@@ -1,0 +1,12 @@
+lanes in a group           runs   seconds  speedup   stress   change
+1, every lane on its own      3     90.15    1.00x   0.3979    +0.0%
+8, but steps far apart        3     88.89    1.01x   0.4020    +1.0%
+2                             3     56.83    1.59x   0.4075    +2.4%
+4                             3     38.89    2.32x   0.3968    -0.3%
+8 (Bluebell)                  3     31.80    2.83x   0.3999    +0.5%
+16                            3     27.60    3.27x   0.4038    +1.5%
+32, the whole warp            3     24.79    3.64x   0.4009    +0.8%
+Averages over the runs. Speedup and change are against groups of 1.
+
+Share of the saved time that disappears when the cache lines are not shared: 98%
+PREDICTION: HOLDS (it needs at least 80%)

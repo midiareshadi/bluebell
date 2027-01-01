@@ -1,0 +1,14 @@
+kernel     block   seconds  speedup    stress      +/-   change
+original    1024     0.037    1.00x    0.6857   0.0001    +0.0%
+group       1024     0.030    1.22x    0.6867   0.0001    +0.1%
+reuse       1024     0.036    1.02x    0.6860   0.0001    +0.0%
+group32     1024     0.018    2.10x    0.6885   0.0003    +0.4%
+original     256     0.052    0.70x    0.6864   0.0002    +0.1%
+group        256     0.033    1.12x    0.6874   0.0002    +0.3%
+reuse        256     0.034    1.08x    0.6856   0.0001    -0.0%
+group32      256     0.018    2.01x    0.6871   0.0003    +0.2%
+Speedup and change are against ODGI's kernel as shipped (original, block 1024).
+
+VERDICT: CONTINUE
+  - group32, block 1024: 2.10x faster than ODGI's kernel, 2.10x faster than ODGI's kernel at its best block size (1024)
+  - group32, block 256: 2.01x faster than ODGI's kernel, 2.01x faster than ODGI's kernel at its best block size (1024)

@@ -1,0 +1,22 @@
+NOT MEASURED: original, reuse
+kernel      runs   seconds  speedup   stress   lowest  highest   change
+odgi           3   238.200    1.00x   0.3217   0.3198   0.3251    +0.0%
+original32     3   235.406    1.01x   0.3165   0.3154   0.3172    -1.6%
+group          3    85.671    2.78x   0.3151   0.3139   0.3170    -2.0%
+group32        3    65.706    3.63x   0.3165   0.3147   0.3197    -1.6%
+size32         3    50.176    4.75x   0.3265   0.3223   0.3339    +1.5%
+Averages over the runs. Speedup and change are against `odgi`.
+Largest measuring error of any stress value: 1.8%
+
+Mean error |layout distance - path distance| / path distance, by path distance in DNA letters
+kernel         <100     <1k    <10k   <100k     <1M    <10M   <100M    more
+odgi          3.188   0.611   0.854   0.931   0.757   0.108   0.006   0.005
+original32    3.274   0.618   0.849   0.931   0.757   0.108   0.006   0.005
+group         3.106   0.622   0.849   0.931   0.757   0.108   0.006   0.005
+group32       3.258   0.611   0.851   0.931   0.757   0.108   0.006   0.005
+size32        3.536   0.624   0.846   0.930   0.757   0.108   0.006   0.005
+
+VERDICT: CONTINUE
+  - group: 2.78x faster than ODGI's kernel
+  - group32: 3.63x faster than ODGI's kernel, 3.58x faster than ODGI's kernel with 32-bit maths
+  - size32: 4.75x faster than ODGI's kernel, 4.69x faster than ODGI's kernel with 32-bit maths
